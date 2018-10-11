@@ -18,3 +18,19 @@ Team – 8
 **ScreenShots:**
 **Code**:
 ![NaiveBayes Code](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/Naive%20Bayes%20Code.PNG?raw=true)
+
+**Output:**
+![fig2](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/Naive%20Bayes%20Output.PNG?raw=true)
+![fig3](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/Naive%20Bayes%20Graph.PNG?raw=true)
+
+**2.	Implementing Support Vector Machine Classification Algorithm:**
+
+**Introduction:** SVC is a classifier that is used to create a boundary between classes of data for the better and correct visualization of data.
+
+**Objectives:** Get the data from by any source and split the data into 20% test and 80% training data and apply SVC with Linear kernel and SVC with RBF kernel and find the accuracies of the predicted values using both the methods.
+
+**Approach:** Got the data from the sklearn datasets and assigned the categories. Assigned the data to train and test using the train test split so that the values are assigned to the train and test. Created two models SVC Linear Kernel and SVC RBF Kernel and fit the data into the models and calculated the predicted and found the accuracy score for both values which are calculated by two separate models.
+
+**Parameters:** Data is taken form the sklearn datasets and perform apply the SVC algorithm.
+
+Conclusion: Applied the SVC algorithm on the data that is being collected from the sklearn data sets and calculated the predicted values using the two models SVC linear kernel and SVC RBF kernel and calculated the accuracies for the both predicted values. Accuracy score is very accurate when used RBF kernel compared to the Linear kernel.
