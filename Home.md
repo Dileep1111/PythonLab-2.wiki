@@ -39,13 +39,18 @@ Team – 8
 **Code:**
 ![fig4](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Code%201.PNG?raw=true)
 ![fig5](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Code%202.PNG?raw=true)
+
 **Output:**
 ![fig6](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20output.PNG?raw=true)
 ![f7](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20C%201.PNG?raw=true)
 ![f8](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20C%202.PNG?raw=true)
 ![f9](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Gamma%201.PNG?raw=true)
 ![f10](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Gamma%202.PNG?raw=true)
+
+
 **Summary:** Accuracy can be increased by mapping the data into feature space and separating the data using a large margin hyperplane and by the aid of new kernels. RBF kernel is best suited for the model and the accuracy level is always maximum.
+
+
 
 3.	**Summarization of the data from an Input file:**
 
@@ -65,8 +70,11 @@ Team – 8
 ![f12](https://github.com/Dileep1111/PythonLab-2/blob/master/input.png?raw=true)
 
 **Code:**
+
 ![f13](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/Program%203%20Code.PNG?raw=true)
+
 **Output:**
+
 ![f14](https://github.com/Dileep1111/PythonLab-2/blob/master/prg3output.png?raw=true)
 
 4.	**K Nearest Neighbor Algorithm implementation:**
@@ -82,11 +90,22 @@ Team – 8
 **Conclusion:** Accuracy will change when the K value is changed and the plotted graph.
 
 **Screenshots:**
+
 **code:**
+
 ![f15](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%20Neighbor%20code.PNG?raw=true)
+
 **Output when K range is between 1 and 5:**
+
 ![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%205%20output.PNG?raw=true)
 ![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%205%20Graph.PNG?raw=true)
+
+
 **Output when K range is between 1 and 50:**
+
 ![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%2050%20Output.PNG?raw=true)
 ![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%2050%20Graph.PNG?raw=true)
+
+**Output when K range is between 1 and 100:**
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%20100%20Output.PNG?raw=true)
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%20100%20Graph.PNG?raw=true)
