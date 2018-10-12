@@ -27,10 +27,66 @@ Team – 8
 
 **Introduction:** SVC is a classifier that is used to create a boundary between classes of data for the better and correct visualization of data.
 
-**Objectives:** Get the data from by any source and split the data into 20% test and 80% training data and apply SVC with Linear kernel and SVC with RBF kernel and find the accuracies of the predicted values using both the methods.
+**Objectives:** Get the data from by any source and split the data into 20% test and 80% training data and apply SVC with poly kernel with degree 4 and SVC with RBF kernel and find the accuracies of the predicted values using both the methods.Changing gamma and C parameters in the model to see how the result may change.
 
-**Approach:** Got the data from the sklearn datasets and assigned the categories. Assigned the data to train and test using the train test split so that the values are assigned to the train and test. Created two models SVC Linear Kernel and SVC RBF Kernel and fit the data into the models and calculated the predicted and found the accuracy score for both values which are calculated by two separate models.
+**Approach:** Got the data from the sklearn datasets and assigned the categories. Assigned the data to train and test using the train test split so that the values are assigned to the train and test. Created two models SVC poly Kernel and SVC RBF Kernel and fit the data into the models and calculated the predicted and found the accuracy score for both values which are calculated by two separate models.Changed gamma and C parameters in the model as[0.1,100] and [0.1,1000], also plotted change when gamma and C parameters are changed.
 
 **Parameters:** Data is taken form the sklearn datasets and perform apply the SVC algorithm.
 
-Conclusion: Applied the SVC algorithm on the data that is being collected from the sklearn data sets and calculated the predicted values using the two models SVC linear kernel and SVC RBF kernel and calculated the accuracies for the both predicted values. Accuracy score is very accurate when used RBF kernel compared to the Linear kernel.
+**Conclusion:** Applied the SVC algorithm on the data that is being collected from the sklearn data sets and calculated the predicted values using the two models SVC poly kernel and SVC RBF kernel and calculated the accuracies for the both predicted values. Accuracy score is very accurate when used RBF kernel compared to the poly kernel.Gamma is a parameter for non linear hyperplanes.The higher the gamma value it tries to exactly fit the training data set.Increasing gamma leads to overfitting as the classifier tries to perfectly fit the training data.C is the penalty parameter of the error term. It controls the trade off between smooth decision boundary and classifying the training points correctly.Increasing C values may lead to overfitting the training data.
+
+**ScreenShots:**
+**Code:**
+![fig4](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Code%201.PNG?raw=true)
+![fig5](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Code%202.PNG?raw=true)
+**Output:**
+![fig6](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20output.PNG?raw=true)
+![f7](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20C%201.PNG?raw=true)
+![f8](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20C%202.PNG?raw=true)
+![f9](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Gamma%201.PNG?raw=true)
+![f10](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/SVM%20Gamma%202.PNG?raw=true)
+**Summary:** Accuracy can be increased by mapping the data into feature space and separating the data using a large margin hyperplane and by the aid of new kernels. RBF kernel is best suited for the model and the accuracy level is always maximum.
+
+3.	**Summarization of the data from an Input file:**
+
+**Introduction:** Summarizing the data present in a file using Tokenization, Lemmatization and Bigrams in the NLP library.
+
+**Objectives:** Read the data from an input file and summarizing the data using various steps and get the most frequent words that are present in the input file compared to the bigrams data which is calculated.
+
+**Approach:** Read the data from an input file and apply Tokenization to split the data into words and apply bigrams so that combination of word pairs is formed and find the maximum frequency of the pair and comparing the words that are present in the input file and occur most frequently.
+
+**Parameters:** Data is an input file which contains any information or anything.
+
+**Conclusion:** Applied the above approach and formed the summary of the data present in a file.
+
+**Screenshots:**
+
+**Input:**
+![f12](https://github.com/Dileep1111/PythonLab-2/blob/master/input.png?raw=true)
+
+**Code:**
+![f13](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/Program%203%20Code.PNG?raw=true)
+**Output:**
+![f14](https://github.com/Dileep1111/PythonLab-2/blob/master/prg3output.png?raw=true)
+
+4.	**K Nearest Neighbor Algorithm implementation:**
+
+ **Introduction:** When an unseen instance of data is seen K nearest Neighbor Algorithm will search through the training data set for the k-most similar instances and find the accurate class for the data instance.
+
+**Objectives:** Plot the graph and find the accuracy using K Nearest Algorithm and find the accuracy difference when K value is changed.
+
+**Approach:** Got the data from the sklearn datasets and fit the data into KNeighborClassifier and find the predicted value by changing the K value and find the difference.
+
+**Parameters:** Data is taken form the sklearn datasets.
+
+**Conclusion:** Accuracy will change when the K value is changed and the plotted graph.
+
+**Screenshots:**
+**code:**
+![f15](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%20Neighbor%20code.PNG?raw=true)
+**Output when K range is between 1 and 5:**
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%205%20output.PNG?raw=true)
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%205%20Graph.PNG?raw=true)
+**Output when K range is between 1 and 50:**
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%2050%20Output.PNG?raw=true)
+![](https://github.com/SireeshaPandala/Python/blob/master/Lab%202/Documentation/K%2050%20Graph.PNG?raw=true)
